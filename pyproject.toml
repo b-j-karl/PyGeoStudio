@@ -13,7 +13,7 @@ name = "PyGeoStudio"
 description = "Python library allowing reading/writing GeoStudio .gsz files"
 readme = "README.md"
 license = { text = "GNU General Public License v3 (GPLv3)" }
-requires-python = ">=3.6"
+requires-python = ">=3.12.1"
 dynamic = ["version"]
 dependencies = [
     "beautifulsoup4>=4.12.3",
@@ -22,6 +22,9 @@ dependencies = [
     "plyfile>=0.8",
     "prettytable>=2.5.0",
     "pytest>=7.0.1",
+    "protobuf>=5.29.0,<6.0.0",
+    "gsi",
+    "pandas>=2.3.2",
 ]
 
 [tool.hatch.version]
@@ -56,3 +59,6 @@ norecursedirs = [
     ".venv",
     "{arch}",
 ]
+
+[tool.uv.sources]
+gsi = { path = "../../../../../Program Files/Seequent/GeoStudio 2025.1/API/gsi-2025.1.0-py3-none-any.whl" }
